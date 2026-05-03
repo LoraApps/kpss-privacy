@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası – KPSS Koç</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f172a;
+            color: #cbd5e1;
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 1px solid rgba(6, 182, 212, 0.2);
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .header-badge {
+            display: inline-block;
+            background: rgba(6, 182, 212, 0.15);
+            color: #06b6d4;
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            border-radius: 20px;
+            padding: 6px 16px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #f1f5f9;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .card-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(6, 182, 212, 0.15);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #f1f5f9;
+        }
+
+        p {
+            color: #94a3b8;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            color: #94a3b8;
+            font-size: 15px;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        ul li:last-child {
+            border-bottom: none;
+        }
+
+        ul li::before {
+            content: "›";
+            color: #06b6d4;
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 1.4;
+            flex-shrink: 0;
+        }
+
+        .highlight-box {
+            background: rgba(6, 182, 212, 0.08);
+            border: 1px solid rgba(6, 182, 212, 0.2);
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin-top: 16px;
+        }
+
+        .highlight-box p {
+            color: #7dd3fc;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+            border: 1px solid rgba(6, 182, 212, 0.25);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .contact-card h2 {
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .contact-card p {
+            margin-bottom: 16px;
+        }
+
+        .email-link {
+            display: inline-block;
+            background: rgba(6, 182, 212, 0.2);
+            color: #06b6d4;
+            text-decoration: none;
+            padding: 10px 24px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 14px;
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            transition: background 0.2s;
+        }
+
+        .email-link:hover {
+            background: rgba(6, 182, 212, 0.35);
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            color: #475569;
+            font-size: 13px;
+        }
+
+        .update-date {
+            display: inline-block;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            padding: 4px 12px;
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-badge">📋 Yasal Belge</div>
+    <h1>🔐 Gizlilik Politikası</h1>
+    <p>KPSS Koç – LoraApps tarafından geliştirilmiştir</p>
+    <div class="update-date">Son güncelleme: Mayıs 2026</div>
+</header>
+
+<div class="container">
+
+    <!-- Giriş -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">👋</div>
+            <h2>Genel Bilgilendirme</h2>
+        </div>
+        <p>
+            KPSS Koç uygulaması, kullanıcıların KPSS sınavına hazırlık sürecini daha verimli ve akıllı bir şekilde yönetebilmeleri için geliştirilmiştir. Gizliliğiniz bizim için son derece önemlidir.
+        </p>
+        <p>
+            Bu Gizlilik Politikası, uygulamamızın hangi verileri topladığını, bu verileri nasıl kullandığını ve koruduğunu açıklamaktadır. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.
+        </p>
+    </div>
+
+    <!-- Toplanan Veriler -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">📊</div>
+            <h2>Toplanan Veriler</h2>
+        </div>
+        <p>Uygulamamız yalnızca aşağıdaki verileri işlemektedir:</p>
+        <ul>
+            <li>Çalışma süreleri ve kronometre kayıtları (cihazda yerel olarak saklanır)</li>
+            <li>Kullanıcının belirlediği haftalık ders programı ve hedefler (cihazda yerel olarak saklanır)</li>
+            <li>Uygulama tercihleri: tema seçimi, bildirim ayarları, ses ve titreşim tercihleri (cihazda yerel olarak saklanır)</li>
+            <li>Yapay zeka asistanı ile yapılan sohbet geçmişi (cihazda yerel olarak saklanır)</li>
+            <li>Kullanıcı tarafından girilen rumuz/takma ad (cihazda yerel olarak saklanır)</li>
+        </ul>
+        <div class="highlight-box">
+            <p>✅ Yukarıdaki veriler yalnızca cihazınızda <strong>yerel olarak (localStorage)</strong> saklanmaktadır. Bu veriler tarafımıza iletilmez ve herhangi bir sunucuda depolanmaz.</p>
+        </div>
+    </div>
+
+    <!-- Toplanmayan Veriler -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">🚫</div>
+            <h2>Toplanmayan Veriler</h2>
+        </div>
+        <p>Aşağıdaki kişisel bilgiler uygulamamız tarafından kesinlikle <strong>toplanmamakta ve işlenmemektedir:</strong></p>
+        <ul>
+            <li>Ad, soyad, kimlik bilgisi</li>
+            <li>E-posta adresi veya telefon numarası</li>
+            <li>Konum bilgisi</li>
+            <li>Kamera veya mikrofon erişimi</li>
+            <li>Cihaz kişi rehberi veya dosyalarına erişim</li>
+            <li>Herhangi bir ödeme bilgisi</li>
+        </ul>
+    </div>
+
+    <!-- Yapay Zeka -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">🤖</div>
+            <h2>Yapay Zeka Asistanı (AI Koç)</h2>
+        </div>
+        <p>
+            Uygulamamız, KPSS konularında yardım sağlamak amacıyla <strong>Groq API</strong> üzerinden çalışan bir yapay zeka asistanı içermektedir. Bu özelliği kullandığınızda:
+        </p>
+        <ul>
+            <li>Girdiğiniz mesajlar, yanıt üretmek amacıyla Groq'un sunucularına iletilir.</li>
+            <li>Kullanıcı çalışma istatistikleri (toplam süre, günlük çalışma gibi özet bilgiler) sohbet bağlamı olarak eklenebilir.</li>
+            <li>İletişim HTTPS protokolü ile şifreli olarak gerçekleştirilir.</li>
+        </ul>
+        <div class="highlight-box">
+            <p>ℹ️ Groq'un gizlilik politikası için: <strong>groq.com/privacy</strong> adresini ziyaret edebilirsiniz.</p>
+        </div>
+    </div>
+
+    <!-- Bildirimler -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">🔔</div>
+            <h2>Bildirimler ve İzinler</h2>
+        </div>
+        <p>Uygulamamız aşağıdaki Android izinlerini kullanmaktadır:</p>
+        <ul>
+            <li><strong>Bildirim İzni:</strong> Mola hatırlatıcıları ve motivasyon bildirimleri göndermek için kullanılır.</li>
+            <li><strong>Ön Plan Servisi İzni:</strong> Kronometre uygulamadan çıkıldığında arka planda çalışmaya devam edebilmesi için kullanılır.</li>
+            <li><strong>İnternet İzni:</strong> Yalnızca yapay zeka asistanı özelliği için Groq API ile iletişim kurmak amacıyla kullanılır.</li>
+        </ul>
+        <p>Bu izinlerin hiçbiri kişisel veri toplamak amacıyla kullanılmamaktadır.</p>
+    </div>
+
+    <!-- Üçüncü Taraflar -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">🔗</div>
+            <h2>Üçüncü Taraf Hizmetler</h2>
+        </div>
+        <p>Uygulamamız aşağıdaki üçüncü taraf hizmetlerini kullanmaktadır:</p>
+        <ul>
+            <li><strong>Groq API:</strong> Yapay zeka sohbet özelliği için. (Yalnızca AI Koç sekmesi kullanıldığında aktif olur)</li>
+            <li><strong>Google Play Services:</strong> Uygulama dağıtımı ve güvenlik için.</li>
+            <li><strong>Google Fonts:</strong> Uygulama arayüzündeki tipografi için (İnternet bağlantısı gerektirir).</li>
+            <li><strong>Ionicons:</strong> Arayüz ikonları için (İnternet bağlantısı gerektirir).</li>
+        </ul>
+    </div>
+
+    <!-- Çocukların Gizliliği -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">👶</div>
+            <h2>Çocukların Gizliliği</h2>
+        </div>
+        <p>
+            KPSS Koç, sınav hazırlık sürecindeki yetişkinlere yönelik geliştirilmiş bir uygulamadır. 13 yaşın altındaki bireylerden bilerek kişisel veri toplamamaktayız.
+        </p>
+    </div>
+
+    <!-- Değişiklikler -->
+    <div class="card">
+        <div class="card-header">
+            <div class="card-icon">📝</div>
+            <h2>Politika Değişiklikleri</h2>
+        </div>
+        <p>
+            Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler olması durumunda uygulama içinde veya Google Play sayfasında bildirim yapılacaktır.
+        </p>
+        <p>
+            Uygulamayı kullanmaya devam etmeniz, güncellenmiş politikayı kabul ettiğiniz anlamına gelecektir.
+        </p>
+    </div>
+
+    <!-- İletişim -->
+    <div class="contact-card">
+        <div style="font-size: 36px; margin-bottom: 12px;">📬</div>
+        <h2>Bizimle İletişime Geçin</h2>
+        <p>Gizlilik politikamız hakkında sorularınız veya talepleriniz için bize ulaşabilirsiniz:</p>
+        <a href="mailto:bilge@lorabilisim.com" class="email-link">bilge@lorabilisim.com</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 LoraApps · KPSS Koç: Akıllı Ders Asistanı – Tüm hakları saklıdır.</p>
+    <div class="update-date">Son güncelleme: Mayıs 2026</div>
+</footer>
+
+</body>
+</html>
